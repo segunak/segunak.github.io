@@ -76,6 +76,10 @@ Where I part ways with Stephens is on editing. An editor doesn't lift the weight
 
 Indeed. So long as you use it responsibly, AI is a valuable tool, not a replacement for your voice, thoughts, and ideas.
 
+> Good writing is something only you can write: your perspective, your experiences, your passion for something. If you don't have these, no amount of polish from agents will save it. [...] AI can't tell you who you're writing for, what you think, or why people should read your article. In the end, I think good writing is useful, clear, and yours, and only the last of those is out of reach for a model.
+>
+> <cite>[Addy Osmani](https://addyosmani.com/) in [*Good writing, with or without an agent*](https://x.com/addyosmani/status/2130198795678015606)</cite>
+
 ## Why I Write
 
 I'm going to leave you with the words of a writer much greater than I am, who perfectly captures why so many of us write, whether anyone reads our work or not.

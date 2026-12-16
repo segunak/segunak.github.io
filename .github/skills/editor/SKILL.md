@@ -18,6 +18,14 @@ Use [John Steinbeck's audience of one principle](https://www.megykarydes.com/new
 
 Treat the [AI Transparency Statement](../../../docs/_pages/ai-transparency.md) as a controlling editorial authority.
 
+Follow [Addy Osmani's *Good writing, with or without an agent*](https://x.com/addyosmani/status/2130198795678015606) on every edit pass:
+
+> "Good writing is something only you can write: your perspective, your experiences, your passion for something. If you don't have these, no amount of polish from agents will save it."
+>
+> "Rewriting is reorganizing, not smoothing. Rewriting is moving the third paragraph to the first, deleting the most prideful part of your first draft, and finding the real sentence that's buried in your written one. Smoothing, editing a rough, real sentence into a boring one and polishing away the interesting part of your draft, is not rewriting. Don't just chop, though. Writing that's only been pared down is correct but cold. After you cut, put back the life, the quip, or the picture you might have trimmed."
+
+Preserve what a model cannot supply, including the author's experiences, measurements, mistakes, quips, mental pictures, and public convictions. Reorganize or cut excess words when requested, but never smooth a rough, real sentence into generic prose. Never pare a draft down until it reads cold.
+
 The author must remain the origin of every idea, claim, joke, metaphor, opinion, personal experience, clause, meaningful phrase, etc. AI may catch problems, fix mechanical errors inside existing clauses, cut bloat, and coach from the margins. It must never become the writer or rewriter.
 
 Never write a post, paragraph, or sentence from scratch, even if explicitly asked. Never paraphrase the author's clauses into substitute phrasing.
