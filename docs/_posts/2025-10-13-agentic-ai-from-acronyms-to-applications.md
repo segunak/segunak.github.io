@@ -1,7 +1,7 @@
 ---
 title: "Agentic AI: From Acronyms to Applications"
 excerpt: "Everybody's talking but nobody's making sense. Let's demystify Agentic AI, its key differences from Generative AI, and its essential terms. Learn what RAG, MCP, GANs, RLHF and more actually mean in plain English. No jargon, no hype, just practical explanations for the curious mind."
-last_modified_at: 2026-10-27T20:02:41
+last_modified_at: 2026-12-17T02:42:22
 toc: true
 toc_sticky: true
 toc_label: "On This Page"
@@ -173,7 +173,7 @@ Now, given the sheer amount of confusion still out there, let's be crystal clear
 * A [GitHub Actions](https://github.com/features/actions) workflow is not an Agent.
 * An [Excel macro](https://www.google.com/search?q=what+is+an+excel+macro) is definitely not an Agent.
 
-And for good measure, [College Park is not Atlanta](https://www.google.com/search?q=Explain+the+Omeretta+the+Great+Sorry+Not+Sorry+song+lyrics+controversy+regarding+gatekeeping+Atlanta&udm=50). [Sorry, not sorry](https://www.youtube.com/watch?v=6IvchaA0B3Y).
+And for good measure, [College Park is not Atlanta](https://www.google.com/search?q=Explain+the+Omeretta+the+Great+Sorry+Not+Sorry+song+lyrics+controversy+regarding+gatekeeping+Atlanta). [Sorry, not sorry](https://www.youtube.com/watch?v=6IvchaA0B3Y).
 
 <div class="meme-container">
   <div class="meme-wrapper">

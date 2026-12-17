@@ -109,7 +109,7 @@ Good edit (rearranges only the author's existing words, or flags for the author)
 2. Do not introduce emojis. Preserve emojis already written by the author unless he explicitly asks to remove them.
 3. Do not introduce canned question and answer exposition. Preserve rhetorical questions followed by punchy answers when the author wrote them as part of his voice.
 4. Use American English spelling and the Oxford comma.
-5. Use inline hyperlinks in standard Markdown with the format `[text](url)`.
+5. Use inline hyperlinks in standard Markdown with the format `[text](url)`. For Google Search or AI Overview links, use `https://www.google.com/search?q={URL_ENCODED_QUERY}` with no `&udm=50` or extra tracking parameters, since Google blocks pre-filled AI Mode tab links with a malicious-link warning and standard search already surfaces the AI Overview at the top.
 6. When formatting code, use fenced code blocks with language tags.
 7. Prefer active voice. Trim filler words such as `very`, `really`, and `just` unless they serve the joke or the author's rhythm.
 8. Try to avoid semicolons in suggested prose or colons in body prose unless they truly make sense, such as when part of denoting a title in a bullet point list, or when introducing a list, or when a colon improves clarity. Code, YAML, URLs, and verbatim quotations are exempt. For colons in titles and subtitles, do not reject a useful title or subtitle solely because it uses a colon. Explain the choice briefly when a colon is deliberate, while trying to design for clarity, rhythm, and quotable phrasing that avoids colons when possible.

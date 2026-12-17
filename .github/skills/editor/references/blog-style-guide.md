@@ -28,7 +28,7 @@ The author tends to be verbose, detailed, and thorough, and values personal stor
 1. **Conversational audience filter:** Name who the post is for in plain, casual language right away when the topic is niche (as in [Microsoft Fabric Lakehouse SQL Analytics Endpoints](../../../../docs/_posts/2025-11-14-microsoft-fabric-lakehouse-sql-analytics-endpoints.md)).
 2. **Payoff first, yap second:** Put the fix, definition, or direct answer in the opening section so skimmers could leave satisfied, then unpack background, nuance, and jokes for readers who stay (as in [MCP vs RAG](../../../../docs/_posts/2025-06-28-mcp-vs-rag.md), [What Is AI Engineering?](../../../../docs/_posts/2026-10-27-what-is-ai-engineering.md), and [GitHub Copilot Auto-Approve URLs](../../../../docs/_posts/2026-02-24-vscode-github-copilot-auto-approve-urls.md)).
 3. **Prologue plus skip-link notice:** When an anecdotal `Some Background` section intentionally precedes a workshop, guide, or ranked list, check whether a top notice with a `#section-id` link would help impatient readers jump straight to the meat (as in [AI Engineering With Petoi Bittle](../../../../docs/_posts/2025-07-23-ai-engineering-petoi-bittle.md) and [Agentic AI: From Acronyms to Applications](../../../../docs/_posts/2025-10-13-agentic-ai-from-acronyms-to-applications.md)).
-4. **Links and asides as threads:** Compress side detours that only serve a subset of readers into hyperlinks, Google AI Mode links, or `An Aside` `.notice--info` blocks rather than stalling the main prose.
+4. **Links and asides as threads:** Compress side detours that only serve a subset of readers into hyperlinks, Google AI Overview search links, or `An Aside` `.notice--info` blocks rather than stalling the main prose.
 
 Trust the reader's intelligence. Do not add basic primers just because some possible reader somewhere may need them. Add context when the intended reader needs it, not when the internet in general might.
 
@@ -43,6 +43,7 @@ When editing:
 3. Do not make every link label painfully explicit. The author sometimes uses links where the surrounding sentence carries the surface meaning and the link adds a second layer.
 4. Keep links conversational. Avoid turning the prose into a citation dump.
 5. When cutting explanation, consider whether a link can preserve the helpful path for curious readers.
+6. For Google Search or AI Overview links, use plain `https://www.google.com/search?q={URL_ENCODED_QUERY}` URLs with no `&udm=50` (which Google blocks with a malicious-link warning instead of running the query) and no browser tracking parameters.
 
 ## Employer References
 

@@ -1,7 +1,7 @@
 ---
 title: "I Don't Understand What I Just Watched, But Dune: Part Three Was Certainly Provocative"
 excerpt: "I don't know that I understood what was going on in Dune: Part Three, but I enjoyed it, which I guess is all that really matters."
-last_modified_at: 2026-12-17T02:27:15
+last_modified_at: 2026-12-17T02:42:22
 toc: true
 toc_sticky: true
 toc_label: "On This Page"
@@ -122,11 +122,11 @@ It's a shame one bad vision ruined it all. And for all his efforts to prevent it
 
 ## Time Skip Shenanigans
 
-I don't understand why Timothée Chalamet, despite being [a year older than me](https://www.google.com/search?q=Timothee+Chalamet+age+on+December+16th%2C+2026&udm=50), looks so young that his children in this film look like they could be his classmates. Zendaya, despite looking just as young, somehow pulls off feeling like their Mom by the strength of her acting alone (it's what the kids are calling *aura* these days).
+I don't understand why Timothée Chalamet, despite being [a year older than me](https://www.google.com/search?q=Timothee+Chalamet+age+on+December+16th), looks so young that his children in this film look like they could be his classmates. Zendaya, despite looking just as young, somehow pulls off feeling like their Mom by the strength of her acting alone (it's what the kids are calling *aura* these days).
 
 This isn't a knock on Timothée's performance. He was awesome. It's just, he looks so young. After a 19-year time skip, his younger sister looks the same age as him. But to Anya's credit, the way she played the character definitely gave off immature little sister vibes, just with a thing for murdering people in fanciful ways rather than swiping your snacks out the pantry.
 
-**An Aside:** I also don't understand how [Zendaya](https://en.wikipedia.org/wiki/Zendaya) stars in two films this year (the other being [*The Odyssey*](https://en.wikipedia.org/wiki/The_Odyssey_(2026_film))) where she's the guiding light for men hallucinating in desert lands. I think I see something of a subgenre for her emerging from this. Films that feature main characters in destitute situations, where amidst the confusion, Zendaya helps them find their way. Imagine [Tom Hanks's](https://en.wikipedia.org/wiki/Tom_Hanks) [*Cast Away*](https://en.wikipedia.org/wiki/Cast_Away), but replace [Wilson](https://www.google.com/search?q=Wilson+the+volleyball+in+Cast+Away&udm=50) with Zendaya. Yeah man. We're on to something.
+**An Aside:** I also don't understand how [Zendaya](https://en.wikipedia.org/wiki/Zendaya) stars in two films this year (the other being [*The Odyssey*](https://en.wikipedia.org/wiki/The_Odyssey_(2026_film))) where she's the guiding light for men hallucinating in desert lands. I think I see something of a subgenre for her emerging from this. Films that feature main characters in destitute situations, where amidst the confusion, Zendaya helps them find their way. Imagine [Tom Hanks's](https://en.wikipedia.org/wiki/Tom_Hanks) [*Cast Away*](https://en.wikipedia.org/wiki/Cast_Away), but replace [Wilson](https://www.google.com/search?q=Wilson+the+volleyball+in+Cast+Away) with Zendaya. Yeah man. We're on to something.
 {: .notice--info}
 
 ## Psychic Powers

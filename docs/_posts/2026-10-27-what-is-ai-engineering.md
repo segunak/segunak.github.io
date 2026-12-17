@@ -1,7 +1,7 @@
 ---
 title: "What Is AI Engineering?"
 excerpt: "AI Engineering is a term that's demonstrated staying power in the fast moving hype-filled world of AI. Here's what it is, and what it isn't."
-last_modified_at: 2026-10-27T20:02:41
+last_modified_at: 2026-12-17T02:42:22
 toc: true
 toc_sticky: true
 toc_label: "On This Page"
@@ -111,7 +111,7 @@ I'm going to try a meme reference that I suspect precious few of you will get, b
 
 🎶🎶🎶
 
-And for good measure, [College Park is not Atlanta](https://www.google.com/search?q=Explain+the+Omeretta+the+Great+Sorry+Not+Sorry+song+lyrics+controversy+regarding+gatekeeping+Atlanta&udm=50). [Sorry, not sorry](https://www.youtube.com/watch?v=6IvchaA0B3Y).
+And for good measure, [College Park is not Atlanta](https://www.google.com/search?q=Explain+the+Omeretta+the+Great+Sorry+Not+Sorry+song+lyrics+controversy+regarding+gatekeeping+Atlanta). [Sorry, not sorry](https://www.youtube.com/watch?v=6IvchaA0B3Y).
 
 <div class="meme-container">
   <div class="meme-wrapper">

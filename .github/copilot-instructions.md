@@ -12,9 +12,9 @@ For any request involving writing, editing, polishing, revising, tightening, rev
 
 The editor skill is the sole authority for editorial workflow, authorship boundaries, voice preservation, house style, punctuation, output mode, front matter scope, media, validation, and corpus grounding.
 
-## Google AI Mode Links
+## Google AI Overview Links
 
-The user likes linking people to knowledge for them to learn more and read for themselves. For AI explanations or overviews, generate a link using `https://www.google.com/search?q={URL_ENCODED_QUERY}&udm=50`. The `q` parameter supplies the question; `udm=50` opens Google AI Mode instead of standard search, providing an AI-generated explanation. See [Google's AI Mode documentation](https://support.google.com/websearch/answer/16011537) and [Chromium source](https://chromium.googlesource.com/chromium/src/+/main/components/omnibox/common/omnibox_feature_configs.h).
+The user likes linking people to knowledge for them to learn more and read for themselves. For Google Search or AI Overview explanations, generate a standard search URL using `https://www.google.com/search?q={URL_ENCODED_QUERY}` (for example, `https://www.google.com/search?q=Timothee+Chalamet+age+on+December+16th`), since Google's AI Overview appears at the top of standard search results automatically. Never add `&udm=50` or direct AI Mode tab parameters, because Google blocks pre-filled AI Mode deep links with a malicious-link warning instead of running the query.
 
 ## Local Git Hooks
 
