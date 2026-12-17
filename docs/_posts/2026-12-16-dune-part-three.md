@@ -1,7 +1,7 @@
 ---
-title: "Dune: Part Three - I Don't Understand What I Just Watched, But It Was Certainly Provocative"
+title: "I Don't Understand What I Just Watched, But Dune: Part Three Was Certainly Provocative"
 excerpt: "I don't know that I understood what was going on in Dune: Part Three, but I enjoyed it, which I guess is all that really matters."
-last_modified_at: 2026-12-17T02:21:05
+last_modified_at: 2026-12-17T02:27:15
 toc: true
 toc_sticky: true
 toc_label: "On This Page"
